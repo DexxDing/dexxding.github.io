@@ -6,11 +6,12 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Dexuan Ding is a Master of Research (MRes) student at Macquarie University, his research lies in AI for dementia, focusing on multimodal modeling of Alzheimer’s disease, from early diagnosis to long-term progression prediction, under the supervision of Dr. Yuankai Qi and Prof. Jian Yang. Prior to that, he received his undergraduate degree from the Australian National University, specializing in machine learning.
+Dexuan Ding is a PhD student at Macquarie University, under the supervision of Dr. Yuankai Qi and Prof. Jiang Yang. His research lies at the intersection of machine learning and biomedicine, with interests spanning representation learning, foundation models, generative modelling, and multimodal learning. His work focuses on developing principled and generalisable machine learning methods for complex biomedical data, with an emphasis on understanding neurodegenerative diseases through diverse biomedical modalities, including medical imaging and proteomics.
 
 ### Education
 
-- **Master of Research**, Computer science and Engineering, Macquarie University, *Jul 2025 - present*
+- **Doctor of Philosophy**, Computer science, Macquarie University, *Oct 2026 - Present*
+- **Master of Research**, Computer science and Engineering, Macquarie University, *Jul 2025 - Jul 2026*
 - **Bachelor of Advanced Computing (Honours)**, Machine Learning, The Australian National University (ANU), *Feb 2021 - Dec 2024*
 
 
@@ -24,5 +25,5 @@ Dexuan Ding is a Master of Research (MRes) student at Macquarie University, his 
 ### Honours & Awards
 
 - NVIDIA Academic Research Grant in "Generative AI: Training and Model Development" for the project “Alzheimer’s Disease Progression Prediction via Generative Diffusion Models” (Sole Student Collaborator), *2025*.
-- Macquarie University Research Excellence Scholarship, *Jul 2025 - Jul 2026*.
+- Macquarie University Research Excellence Scholarship, *Jul 2025 - Jul 2029*.
 - ACM International Conference on Multimedia (ACM MM) Outstanding Reviewer, 2024.
