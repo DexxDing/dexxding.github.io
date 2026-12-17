@@ -17,6 +17,7 @@ Dexuan Ding is a PhD student at Macquarie University, under the supervision of D
 
 ### Recent News
 
+- Dec 2026: Our work "Reduce, Then Encode: Multiscale Volumetric Reduction for 2D Foundation Models in Brain MRI" has been accepted to **ICLR2027**!
 - Dec 2025: Our project "Alzheimer’s Disease Progression Prediction via Generative Diffusion Models" received the **NVIDIA Academic Research Grant**!
 - Mar 2025: I will commence my Master of Research (MRes) program at Macquarie University in July 2025.
 - Jan 2025: Our work "*Learnable Expansion of Graph Operators for Multi-Modal Feature Fusion*" has been accepted to **ICLR2025**!
