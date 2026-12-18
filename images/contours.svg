@@ -2,7 +2,7 @@
   <defs>
     <path id="loop" d="M -181,-59 C -190,-156 -128,-217 -20,-194 S 197,-149 192,-51 S 108,206 15,203 S -166,156 -181,-59 Z"/>
   </defs>
-  <g fill="none" stroke="#45968b" stroke-width="0.9" stroke-opacity=".47">
+  <g fill="none" stroke="#497ab7" stroke-width="0.9" stroke-opacity=".47">
     <use href="#loop" transform="translate(210 225) rotate(-15) scale(1.000 1.000)"/>
     <use href="#loop" transform="translate(210 225) rotate(-13.1) scale(0.985 0.988)"/>
     <use href="#loop" transform="translate(210 225) rotate(-11.2) scale(0.970 0.976)"/>
