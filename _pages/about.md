@@ -19,10 +19,7 @@ redirect_from:
     <p>I am a PhD student at Macquarie University, supervised by Dr. Yuankai Qi and Prof. Jian Yang. My research lies at the intersection of machine learning and biomedicine, with interests in representation learning, foundation models, and generative modelling.</p>
     <p>My current work spans <strong>medical imaging</strong> and <strong>proteomics</strong>. Broadly, I am interested in developing principled machine learning methods that connect information across biomedical modalities and biological scales, with the long-term goal of advancing disease understanding and biological discovery.</p>
     <div class="contact">
-      <a href="mailto:{{ site.author.email }}">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
-        {{ site.author.email }}
-      </a>
+      {% include email-button.html icon="envelope" %}
       <a href="{{ site.author.googlescholar | escape }}">
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6L1 9zm5 3v5q6 5 12 0v-5m4-2v6"/></svg>
         Google Scholar
