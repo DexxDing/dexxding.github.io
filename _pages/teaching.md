@@ -10,6 +10,13 @@ redirect_from:
 <p class="prose">I have served as a teaching assistant for the following computer science courses at Macquarie University.</p>
 
 <section class="block">
+  <h2>Semester 2, 2026</h2>
+  <ul class="courses">
+    <li><span>COMP3420 / COMP6420</span> Artificial Intelligence for Text and Vision</li>
+  </ul>
+</section>
+
+<section class="block">
   <h2>Semester 1, 2026</h2>
   <ul class="courses">
     <li><span>COMP8450</span> Deep Learning and AI for Vision Applications</li>
