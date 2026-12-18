@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Adapted from Yaoyao Liu's Minimal Light (CC0), https://github.com/yaoyao-liu/minimal-light -->
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% capture page_title %}{% if page.url != '/' %}{{ page.title }} · {% endif %}{{ site.title }}{% endcapture %}
+  <title>{{ page_title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:image" content="{{ '/images/portrait.webp' | absolute_url }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="/images/dd.svg">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/newsreader.woff2" crossorigin>
+  <script>
+    try {
+      const mode = localStorage.getItem('appearance');
+      if (mode === 'dark' || mode === 'light') document.documentElement.dataset.mode = mode;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/assets/css/profile.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell top">
+    <a class="signature" href="/" aria-label="{{ site.title }} home">
+      <svg width="48" height="34" viewBox="0 0 48 34" aria-hidden="true">
+        <path fill="currentColor" d="M3 3h10a14 14 0 1 1 0 28H3zm5 4.5v19h5a9.5 9.5 0 1 0 0-19z" fill-rule="evenodd"/>
+        <path fill="var(--accent)" d="M20 3h10a14 14 0 1 1 0 28H20zm5 4.5v19h5a9.5 9.5 0 1 0 0-19z" fill-rule="evenodd"/>
+      </svg>
+    </a>
+    <nav aria-label="Main">
+      {% for item in site.data.navigation.main %}
+      <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+    <button class="appearance" type="button" hidden aria-label="Dark mode" aria-pressed="false">
+      <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14.2A9 9 0 0 1 9.8 3.5 9 9 0 1 0 20.5 14.2Z"/></svg>
+      <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    </button>
+  </header>
+  <main class="shell" id="main">
+    {% if page.url != '/' %}<h1 class="page-title">{{ page.title }}</h1>{% endif %}
+    {{ content }}
+  </main>
+  <footer class="shell bottom">
+    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    <div>
+      <a href="mailto:{{ site.author.email }}">Email</a>
+      <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+      <a href="/sitemap/">Sitemap</a>
+    </div>
+  </footer>
+  <script>
+    const toggle = document.querySelector('.appearance');
+    const html = document.documentElement;
+    const osMode = window.matchMedia('(prefers-color-scheme: dark)');
+    function syncMode() {
+      const dark = html.dataset.mode ? html.dataset.mode === 'dark' : osMode.matches;
+      toggle.setAttribute('aria-pressed', String(dark));
+    }
+    syncMode();
+    toggle.hidden = false;
+    osMode.addEventListener?.('change', syncMode);
+    toggle.addEventListener('click', () => {
+      html.dataset.mode = toggle.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
+      syncMode();
+      try { localStorage.setItem('appearance', html.dataset.mode); } catch {}
+    });
+  </script>
+</body>
+</html>

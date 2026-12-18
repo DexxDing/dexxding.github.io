@@ -1,10 +1,11 @@
 ---
+layout: profile
 permalink: /experience/
-title: "Experience"
-author_profile: true
-redirect_from: 
+title: Experience
+redirect_from:
   - /experience.html
 ---
 
-
-While I’m new to professional experience, I’m enthusiastic about contributing my skills to exciting projects. Feel free to email me if you’re interested in collaborating!
+<div class="prose">
+  <p>While I’m new to professional experience, I’m enthusiastic about contributing my skills to exciting projects. Feel free to <a href="mailto:{{ site.author.email }}">email me</a> if you’re interested in collaborating!</p>
+</div>
