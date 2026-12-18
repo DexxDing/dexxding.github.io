@@ -1,0 +1,1 @@
+<button type="button" class="email-action" onclick="window.location.href = 'mailto:' + atob('{{ site.author.email_b64 }}')">{% if include.icon == 'envelope' %}<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>{% endif %}{{ include.label | default: 'Email' | escape }}</button>
