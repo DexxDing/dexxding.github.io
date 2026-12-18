@@ -100,6 +100,7 @@ nav a[aria-current]::after {
 .appearance[aria-pressed="true"] .moon, .appearance[aria-pressed="false"] .sun { display: none; }
 
 .intro {
+  position: relative;
   display: grid;
   grid-template-columns: 1fr 30%;
   grid-template-rows: auto auto;
@@ -141,6 +142,38 @@ nav a[aria-current]::after {
 .bottom .email-action:hover { color: var(--accent); text-decoration: none; }
 .contact a, .contact .email-action { display: inline-flex; align-items: center; gap: 8px; font-size: .93rem; font-weight: 500; }
 .contact svg { width: 19px; height: 19px; }
+
+/* The reviewer peeks over the rule above Recent News. */
+.reviewer {
+  position: absolute; right: 3%; bottom: 0;
+  width: 60px; height: 48px;
+}
+.reviewer summary {
+  display: block; position: relative; height: 100%; overflow: hidden;
+  list-style: none; cursor: pointer; border-radius: 8px 8px 0 0;
+}
+.reviewer summary::-webkit-details-marker { display: none; }
+.reviewer img {
+  display: block; width: 100%; height: auto; pointer-events: none;
+  transform: translateY(24px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reviewer img { transition: transform .24s cubic-bezier(.2, .8, .3, 1.15); }
+}
+@media (hover: hover) {
+  .reviewer summary:hover img { transform: translateY(7px); }
+}
+.reviewer summary:focus-visible img { transform: translateY(7px); }
+.reviewer[open] summary img { transform: translateY(-3px); }
+.review-note {
+  position: absolute; right: 100%; bottom: 6px;
+  text-align: right; white-space: nowrap;
+  font-size: .84rem; line-height: 1.4; color: var(--ink);
+}
+.review-note span {
+  display: block; font: 500 .7rem/1.4 var(--mono); color: var(--muted);
+}
+
 .block {
   border-top: 1px solid var(--rule);
   padding: 40px 0;
@@ -230,7 +263,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
 }
 @media (max-width: 760px) {
   main { padding-top: 42px; }
-  .intro { grid-template-columns: 1fr 25%; padding-bottom: 36px; }
+  .intro { grid-template-columns: 1fr 25%; padding-bottom: 54px; }
   .identity { align-self: center; }
   .portrait { grid-row: 1; }
   .portrait img { aspect-ratio: 1; border-radius: 10px; }
@@ -268,7 +301,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   .page-title { font-size: 2.7rem; }
 }
 @media print {
-  .top, .bottom, .appearance, .portrait::before { display: none; }
+  .top, .bottom, .appearance, .portrait::before, .reviewer { display: none; }
   .shell { width: 100%; }
   main { padding-top: 0; }
   body { font-size: 11pt; }
