@@ -49,7 +49,9 @@
     {{ content }}
   </main>
   <footer class="shell bottom">
-    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    <span>© {{ site.time | date: '%Y' }} {{ site.title }}{% if page.url == '/' %}
+      <span class="training-note">Last updated {{ site.time | date: '%B %Y' }}. Still&nbsp;training.</span>
+    {% endif %}</span>
     <div>
       {% include email-button.html %}
       <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
