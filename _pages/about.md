@@ -2,6 +2,7 @@
 layout: profile
 permalink: /
 title: About
+description: "Dexuan Ding is a PhD student at Macquarie University researching representation learning and multimodal fusion, with applications in biomedicine."
 redirect_from:
   - /about/
   - /about.html
@@ -17,7 +18,7 @@ redirect_from:
   </div>
   <div class="bio">
     <p>I am a PhD student at Macquarie University, supervised by Dr. Yuankai Qi and Prof. Jian Yang.</p>
-    <p>I work at the intersection of <strong>machine learning</strong> and <strong>biomedicine</strong>. I’m interested in how we can infer the state of a biological system from partial observations and predict how it might change under different conditions.</p>
+    <p>My research focuses on <strong>representation learning</strong> and <strong>multimodal fusion</strong>, with applications in biomedicine. I’m particularly interested in how models combine complementary information across modalities and how pretrained representations transfer to new domains.</p>
     <p>Outside the lab, I enjoy cooking, playing tennis, and collecting memes.&nbsp;<span aria-hidden="true">🍳&nbsp;🎾&nbsp;🫠</span></p>
     <div class="contact">
       {% include email-button.html icon="envelope" %}
@@ -47,7 +48,7 @@ redirect_from:
   <ul class="news">
     <li><time datetime="2026-12">Dec 2026</time><div>Our work <a href="/publications/#mvr">Reduce, Then Encode: Multiscale Volumetric Reduction for 2D Foundation Models in Brain MRI</a> has been accepted to <strong>ICLR 2027</strong>!</div></li>
     <li><time datetime="2025-12">Dec 2025</time><div>Our project “Alzheimer’s Disease Progression Prediction via Generative Diffusion Models” received the <strong>NVIDIA Academic Research Grant</strong>!</div></li>
-    <li><time datetime="2025-03">Mar 2025</time><div>I will commence my Master of Research (MRes) program at Macquarie University in July 2025.</div></li>
+    <li><time datetime="2025-03">Mar 2025</time><div>I will begin the <strong>MRes + PhD</strong> pathway at Macquarie University in July 2025.</div></li>
     <li><time datetime="2025-01">Jan 2025</time><div>Our work <a href="/publications/#lego">Learnable Expansion of Graph Operators for Multi-Modal Feature Fusion</a> has been accepted to <strong>ICLR 2025</strong>!</div></li>
   </ul>
 </section>
