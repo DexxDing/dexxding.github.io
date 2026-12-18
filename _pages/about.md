@@ -10,7 +10,7 @@ redirect_from:
 
 <div class="intro">
   <div class="identity">
-    <h1>{{ site.author.name }}</h1>
+    <h1><span>{{ site.author.name }}</span> <span lang="zh-Hans">丁德瑄</span></h1>
     <p class="role">{{ site.author.bio }} <span>·</span> {{ site.author.employer }}, {{ site.author.location }}</p>
   </div>
   <div class="portrait">
@@ -19,6 +19,7 @@ redirect_from:
   <div class="bio">
     <p>I am a PhD student at Macquarie University, supervised by <a href="https://sites.google.com/site/yuankiqi/home">Dr. Yuankai Qi</a> and Prof. Jian Yang.</p>
     <p>I’m broadly interested in <strong>representation learning</strong>, <strong>multimodal learning</strong>, and <strong>AI for science</strong>, with a particular focus on biomedicine.</p>
+    <p>I’m always happy to chat about research, explore collaborations, or grab a coffee in Sydney.&nbsp;<span aria-hidden="true">☕</span></p>
     <p>Outside the lab, I enjoy cooking, playing tennis, and collecting memes.&nbsp;<span aria-hidden="true">🍳&nbsp;🎾&nbsp;🫠</span></p>
     <div class="contact">
       {% include email-button.html icon="envelope" %}
