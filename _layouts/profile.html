@@ -49,10 +49,9 @@
   <footer class="shell bottom">
     <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
     <div>
-      <a href="mailto:{{ site.author.email }}">Email</a>
+      {% include email-button.html %}
       <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
       <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
-      <a href="/sitemap/">Sitemap</a>
     </div>
   </footer>
   <script>
@@ -70,6 +69,28 @@
       html.dataset.mode = toggle.getAttribute('aria-pressed') === 'true' ? 'light' : 'dark';
       syncMode();
       try { localStorage.setItem('appearance', html.dataset.mode); } catch {}
+    });
+
+    document.addEventListener('click', event => {
+      const link = event.target.closest('.paper-figure');
+      if (!link || event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      const viewer = document.createElement('dialog');
+      if (!viewer.showModal) return;
+      event.preventDefault();
+      viewer.className = 'figure-viewer';
+      viewer.setAttribute('aria-label', link.closest('article').querySelector('h2').textContent);
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.textContent = '×';
+      close.setAttribute('aria-label', 'Close figure');
+      close.addEventListener('click', () => viewer.close());
+      viewer.addEventListener('click', e => {
+        if (e.target === viewer) viewer.close();
+      });
+      viewer.addEventListener('close', () => viewer.remove(), { once: true });
+      viewer.append(close, link.querySelector('img').cloneNode());
+      document.body.append(viewer);
+      viewer.showModal();
     });
   </script>
 </body>
