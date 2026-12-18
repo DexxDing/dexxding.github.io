@@ -6,7 +6,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Dexuan Ding is a PhD student at Macquarie University, under the supervision of Dr. Yuankai Qi and Prof. Jiang Yang. His research lies at the intersection of machine learning and biomedicine, with interests spanning representation learning, foundation models, generative modelling, and multimodal learning. His work focuses on developing principled and generalisable machine learning methods for complex biomedical data, with an emphasis on understanding neurodegenerative diseases through diverse biomedical modalities, including medical imaging and proteomics.
+I am a PhD student at Macquarie University, supervised by Dr. Yuankai Qi and Prof. Jiang Yang. My research lies at the intersection of machine learning and biomedicine, with interests in representation learning, foundation models, and generative modelling.
+My current work spans medical imaging and proteomics. Broadly, I am interested in developing principled machine learning methods that connect information across biomedical modalities and biological scales, with the long-term goal of advancing disease understanding and biological discovery.
 
 ### Education
 
