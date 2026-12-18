@@ -31,6 +31,15 @@ redirect_from:
       </a>
     </div>
   </div>
+  <details class="reviewer">
+    <summary aria-label="A note from Reviewer #2">
+      <img src="/images/reviewer.webp" width="192" height="242" alt="">
+    </summary>
+    <div class="review-note">
+      <span>Reviewer #2</span>
+      “Please cite my memes.”
+    </div>
+  </details>
 </div>
 
 <section class="block" id="recent-news">
