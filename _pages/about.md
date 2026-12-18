@@ -2,7 +2,7 @@
 layout: profile
 permalink: /
 title: About
-description: "Dexuan Ding is a PhD student at Macquarie University researching representation learning and multimodal fusion, with applications in biomedicine."
+description: "Dexuan Ding is a PhD student at Macquarie University interested in representation learning, multimodal AI, and their applications in biomedicine."
 redirect_from:
   - /about/
   - /about.html
@@ -17,8 +17,8 @@ redirect_from:
     <img width="1080" height="824" src="/images/portrait.webp" alt="Dexuan Ding" fetchpriority="high">
   </div>
   <div class="bio">
-    <p>I am a PhD student at Macquarie University, supervised by Dr. Yuankai Qi and Prof. Jian Yang.</p>
-    <p>My research focuses on <strong>representation learning</strong> and <strong>multimodal fusion</strong>, with applications in biomedicine. I’m particularly interested in how models combine complementary information across modalities and how pretrained representations transfer to new domains.</p>
+    <p>I am a PhD student at Macquarie University, supervised by <a href="https://sites.google.com/site/yuankiqi/home">Dr. Yuankai Qi</a> and Prof. Jian Yang.</p>
+    <p>I’m broadly interested in <strong>representation learning</strong>, <strong>multimodal AI</strong>, and their applications in biomedicine.</p>
     <p>Outside the lab, I enjoy cooking, playing tennis, and collecting memes.&nbsp;<span aria-hidden="true">🍳&nbsp;🎾&nbsp;🫠</span></p>
     <div class="contact">
       {% include email-button.html icon="envelope" %}
