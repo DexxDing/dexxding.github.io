@@ -176,7 +176,7 @@ nav a[aria-current]::after {
   scroll-margin-top: 20px;
 }
 .block > h2 { padding-top: 2px; }
-.news li {
+.news li, .early-entry {
   display: grid;
   grid-template-columns: 92px minmax(0, 1fr);
   gap: 12px;
@@ -189,6 +189,21 @@ time, .entries span, .courses span, .venue {
 }
 .news time { white-space: nowrap; }
 .news a { font-weight: 500; }
+.earlier-news { margin-top: 12px; }
+.earlier-news summary {
+  display: flex; align-items: center; gap: 10px; width: fit-content;
+  min-height: 44px; font-size: .9rem; font-weight: 500;
+  color: var(--muted); list-style: none; cursor: pointer;
+}
+.earlier-news summary::-webkit-details-marker { display: none; }
+.earlier-news summary::before {
+  content: ""; width: 7px; height: 7px; margin-left: 2px;
+  border-right: 1.5px solid; border-bottom: 1.5px solid;
+  transform: rotate(-45deg);
+}
+.earlier-news summary:hover, .earlier-news[open] summary { color: var(--accent); }
+.earlier-news[open] summary::before { transform: translateY(-2px) rotate(45deg); }
+.early-entry { margin-top: 8px; }
 .entries li { display: flex; justify-content: space-between; gap: 26px; }
 .entries span { white-space: nowrap; }
 .entries div { color: var(--muted); }
@@ -267,7 +282,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   .bio { grid-column: 1 / -1; margin-top: 28px; }
   .contact { margin-top: 22px; }
   .block { grid-template-columns: minmax(0, 1fr); row-gap: 20px; padding: 32px 0; }
-  .news li { grid-template-columns: 82px minmax(0, 1fr); }
+  .news li, .early-entry { grid-template-columns: 82px minmax(0, 1fr); }
   .bottom { flex-wrap: wrap-reverse; }
   .paper { row-gap: 18px; }
   .paper-figure { width: 100%; }
@@ -289,7 +304,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   .portrait img { aspect-ratio: 4/5; }
   .contact { column-gap: clamp(9px, 4vw, 16px); }
   .contact a, .contact .email-action { gap: 5px; font-size: .91rem; }
-  .news li { display: block; }
+  .news li, .early-entry { display: block; }
   .news time { display: block; margin-bottom: 5px; color: var(--accent); }
   .bottom { flex-direction: column-reverse; align-items: start; font-size: .83rem; }
   .bottom div { gap: 9px 15px; }
@@ -297,7 +312,7 @@ html:has(.figure-viewer[open]) { overflow: hidden; }
   .page-title { font-size: 2.7rem; }
 }
 @media print {
-  .top, .bottom, .appearance, .reviewer { display: none; }
+  .top, .bottom, .appearance, .reviewer, .earlier-news { display: none; }
   .shell { width: 100%; }
   main { padding-top: 0; }
   body { font-size: 11pt; }
