@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 450" preserveAspectRatio="none">
+  <defs>
+    <path id="loop" d="M -181,-59 C -190,-156 -128,-217 -20,-194 S 197,-149 192,-51 S 108,206 15,203 S -166,156 -181,-59 Z"/>
+  </defs>
+  <g fill="none" stroke="#45968b" stroke-width="0.9" stroke-opacity=".47">
+    <use href="#loop" transform="translate(210 225) rotate(-15) scale(1.000 1.000)"/>
+    <use href="#loop" transform="translate(210 225) rotate(-13.1) scale(0.985 0.988)"/>
+    <use href="#loop" transform="translate(210 225) rotate(-11.2) scale(0.970 0.976)"/>
+    <use href="#loop" transform="translate(210 225) rotate(-9.3) scale(0.955 0.964)"/>
+    <use href="#loop" transform="translate(210 225) rotate(-7.4) scale(0.940 0.952)"/>
+    <use href="#loop" transform="translate(210 225) rotate(-5.5) scale(0.925 0.940)"/>
+    <use href="#loop" transform="translate(210 225) rotate(-3.6) scale(0.910 0.928)"/>
+    <use href="#loop" transform="translate(210 225) rotate(-1.7) scale(0.895 0.916)"/>
+    <use href="#loop" transform="translate(210 225) rotate(0.2) scale(0.880 0.904)"/>
+    <use href="#loop" transform="translate(210 225) rotate(2.1) scale(0.865 0.892)"/>
+    <use href="#loop" transform="translate(210 225) rotate(4) scale(0.850 0.880)"/>
+    <use href="#loop" transform="translate(210 225) rotate(5.9) scale(0.835 0.868)"/>
+    <use href="#loop" transform="translate(210 225) rotate(7.8) scale(0.820 0.856)"/>
+    <use href="#loop" transform="translate(210 225) rotate(9.7) scale(0.805 0.844)"/>
+    <use href="#loop" transform="translate(210 225) rotate(11.6) scale(0.790 0.832)"/>
+    <use href="#loop" transform="translate(210 225) rotate(13.5) scale(0.775 0.820)"/>
+    <use href="#loop" transform="translate(210 225) rotate(15.4) scale(0.760 0.808)"/>
+  </g>
+</svg>
