@@ -11,17 +11,17 @@ locale                   : "en-US"
 title                    : "Dexuan Ding"
 title_separator          : "-"
 name                     : &name "Dexuan Ding"
-description              : &description "personal description"
-url                      : https://dexxding.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "DexxDing/dexxding.github.io"
+description              : &description "Dexuan Ding, PhD student at Macquarie University. Machine learning for medical imaging and proteomics."
+url                      : "https://dexuanding.github.io"
+repository               : "dexuanding/dexuanding.github.io"
+baseurl                  : ""
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile2.png"
+  avatar           : "portrait.webp"
   name             : "Dexuan Ding"
   pronouns         : # example: "she/her"  
   bio              : "PhD Student"
