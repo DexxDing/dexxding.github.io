@@ -1,37 +1,30 @@
 ---
-layout: archive
-title: "Sitemap"
+layout: profile
+title: Sitemap
 permalink: /sitemap/
-author_profile: true
 ---
 
-{% include base_path %}
+<ul class="directory">
+  {% for item in site.data.navigation.main %}
+  <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+  {% endfor %}
+  <li><a href="/sitemap.xml">XML sitemap</a></li>
+</ul>
 
-A list of all the posts and pages found on the site. For you robots out there, there is an [XML version]({{ base_path }}/sitemap.xml) available for digesting as well.
-
-<h2>Pages</h2>
-{% for post in site.pages %}
-  {% include archive-single.html %}
-{% endfor %}
-
-<h2>Posts</h2>
-{% for post in site.posts %}
-  {% include archive-single.html %}
-{% endfor %}
-
-{% capture written_label %}'None'{% endcapture %}
-
-{% for collection in site.collections %}
-{% unless collection.output == false or collection.label == "posts" %}
-  {% capture label %}{{ collection.label }}{% endcapture %}
-  {% if label != written_label %}
-  <h2>{{ label }}</h2>
-  {% capture written_label %}{{ label }}{% endcapture %}
-  {% endif %}
-{% endunless %}
-{% for post in collection.docs %}
-  {% unless collection.output == false or collection.label == "posts" %}
-  {% include archive-single.html %}
-  {% endunless %}
-{% endfor %}
-{% endfor %}
+<details class="archive">
+  <summary>Other pages and archives</summary>
+  <ul>
+    {% for entry in site.pages %}
+      {% if entry.title and entry.layout != 'profile' and entry.layout != 'redirect' %}
+      <li><a href="{{ entry.url }}">{{ entry.title | escape }}</a></li>
+      {% endif %}
+    {% endfor %}
+    {% for collection in site.collections %}
+      {% if collection.output %}
+        {% for entry in collection.docs %}
+          {% if entry.title %}<li><a href="{{ entry.url }}">{{ entry.title | escape }}</a></li>{% endif %}
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
+  </ul>
+</details>
