@@ -16,8 +16,8 @@ redirect_from:
     <img width="1080" height="824" src="/images/portrait.webp" alt="Dexuan Ding" fetchpriority="high">
   </div>
   <div class="bio">
-    <p>I am a PhD student at Macquarie University, supervised by Dr. Yuankai Qi and Prof. Jian Yang. My research lies at the intersection of machine learning and biomedicine, with interests in representation learning, foundation models, and generative modelling.</p>
-    <p>My current work spans <strong>medical imaging</strong> and <strong>proteomics</strong>. Broadly, I am interested in developing principled machine learning methods that connect information across biomedical modalities and biological scales, with the long-term goal of advancing disease understanding and biological discovery.</p>
+    <p>I am a PhD student at Macquarie University, supervised by Dr. Yuankai Qi and Prof. Jian Yang.</p>
+    <p>I work at the intersection of <strong>machine learning</strong> and <strong>biomedicine</strong>. I’m interested in how we can infer the state of a biological system from partial observations and predict how it might change under different conditions.</p>
     <p>Outside the lab, I enjoy cooking, playing tennis, and collecting memes.&nbsp;<span aria-hidden="true">🍳&nbsp;🎾&nbsp;🫠</span></p>
     <div class="contact">
       {% include email-button.html icon="envelope" %}
@@ -33,7 +33,7 @@ redirect_from:
   </div>
   <details class="reviewer">
     <summary aria-label="A note from Reviewer #2">
-      <img src="/images/reviewer.webp" width="192" height="242" alt="">
+      <img src="/images/reviewer.webp" width="60" height="76" alt="">
     </summary>
     <div class="review-note">
       <span>Reviewer #2</span>

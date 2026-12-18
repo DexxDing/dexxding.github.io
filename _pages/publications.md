@@ -39,3 +39,13 @@ redirect_from:
     </div>
   </article>
 </div>
+
+<section class="block service" id="service" aria-labelledby="service-title">
+  <h2 id="service-title">Academic Service</h2>
+  <dl>
+    <dt>Conference reviewer</dt>
+    <dd>NeurIPS, ICLR, ACM MM</dd>
+    <dt>Journal reviewer</dt>
+    <dd>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</dd>
+  </dl>
+</section>
