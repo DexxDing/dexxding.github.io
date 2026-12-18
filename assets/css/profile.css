@@ -109,6 +109,14 @@ nav a[aria-current]::after {
   padding-bottom: 64px;
 }
 .identity { align-self: end; }
+.identity h1 {
+  display: flex; align-items: baseline; flex-wrap: wrap;
+  gap: .25rem 1rem;
+}
+.identity h1 [lang="zh-Hans"] {
+  font: 400 clamp(1rem, .4em, 1.65rem)/1.4 "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  letter-spacing: .08em; white-space: nowrap; color: var(--muted);
+}
 .role { color: var(--accent); font-size: 1.12rem; font-weight: 500; margin-top: 4px; }
 .role span { padding-inline: 5px; }
 .bio { margin-top: 22px; font-size: 1.12rem; line-height: 1.65; }
@@ -217,6 +225,7 @@ time, .entries span, .courses span, .venue {
 }
 .bottom div { flex-wrap: wrap; gap: 20px; }
 .bottom a { color: inherit; }
+.training-note { display: block; margin-top: .15rem; font-size: .95em; }
 
 .page-title { font-size: clamp(3rem, 6vw, 4.25rem); margin-bottom: 38px; }
 .prose { max-width: 64ch; font-size: 1.2rem; margin-bottom: 48px; }
