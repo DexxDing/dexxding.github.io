@@ -50,6 +50,7 @@ redirect_from:
     <li><time datetime="2025-12">Dec 2025</time><div>Our project “Alzheimer’s Disease Progression Prediction via Generative Diffusion Models” received the <strong>NVIDIA Academic Research Grant</strong>!</div></li>
     <li><time datetime="2025-03">Mar 2025</time><div>I will begin the <strong>Master of Research (MRes) + PhD</strong> pathway at Macquarie University in July 2025.</div></li>
     <li><time datetime="2025-01">Jan 2025</time><div>Our work <a href="/publications/#lego">Learnable Expansion of Graph Operators for Multi-Modal Feature Fusion</a> has been accepted to <strong>ICLR 2025</strong>!</div></li>
+    <li><time datetime="2024-12">Dec 2024</time><div>I graduated from the Australian National University with a <strong>Bachelor of Advanced Computing (Honours)</strong>!</div></li>
   </ul>
 </section>
 
