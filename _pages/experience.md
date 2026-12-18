@@ -7,5 +7,5 @@ redirect_from:
 ---
 
 <div class="prose">
-  <p>While I’m new to professional experience, I’m enthusiastic about contributing my skills to exciting projects. Feel free to <a href="mailto:{{ site.author.email }}">email me</a> if you’re interested in collaborating!</p>
+  <p>While I’m new to professional experience, I’m enthusiastic about contributing my skills to exciting projects. Feel free to {% include email-button.html label="email me" %} if you’re interested in collaborating!</p>
 </div>
